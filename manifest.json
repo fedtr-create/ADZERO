@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "ADZERO",
+  "version": "0.1.0",
+  "description": "Privacy and advertisement filtering extension",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "*://*.character.ai/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ads",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}
